@@ -1,9 +1,10 @@
 # ComfyUI managed symlinks (relative to REPO_DIR / stable-diffusion-comfy).
 # Format: <relative_path> -> <absolute_target>
 # Applied by sd_comfy/main.sh after ComfyUI git pull (and on each setup).
-# Snapshot from live Paperspace install 2026-09-21.
+# Snapshot from live Paperspace install 2026-11-23.
 
 custom_nodes/comfyui_controlnet_aux/ckpts -> /tmp/stable-diffusion-models/controlnet
+models/BiRefNet -> /tmp/stable-diffusion-models/segmentation
 models/HeartMuLa -> /tmp/stable-diffusion-models/controlnet
 models/LBM -> /tmp/stable-diffusion-models/controlnet
 models/LLM -> /tmp/stable-diffusion-models/llm_checkpoints
@@ -12,26 +13,39 @@ models/LLavacheckpoints -> /tmp/stable-diffusion-models/llm_checkpoints
 models/RMBG -> /tmp/stable-diffusion-models/controlnet
 models/SAM -> /tmp/stable-diffusion-models/controlnet
 models/SEEDVR2 -> /tmp/stable-diffusion-models/upscaler
+models/SeeThrough -> /tmp/stable-diffusion-models/segmentation
 models/TTS -> /tmp/stable-diffusion-models/controlnet
-models/checkpoints -> /tmp/stable-diffusion-models/sd
 models/audio_encoders -> /tmp/stable-diffusion-models/lora
+models/background_removal -> /tmp/stable-diffusion-models/segmentation
+models/checkpoints -> /tmp/stable-diffusion-models/sd
 models/clip -> /tmp/stable-diffusion-models/text_encoders
 models/clip_vision -> /tmp/stable-diffusion-models/text_encoders
+models/configs -> /tmp/stable-diffusion-models/misc
 models/controlnet -> /tmp/stable-diffusion-models/controlnet
 models/depthanything3 -> /tmp/stable-diffusion-models/controlnet
+models/detection -> /tmp/stable-diffusion-models/segmentation
+models/diffusers -> /tmp/stable-diffusion-models/misc
 models/diffusion_models -> /tmp/stable-diffusion-models/sd
 models/embeddings -> /tmp/stable-diffusion-models/embedding
 models/facexlib -> /tmp/stable-diffusion-models/controlnet
+models/fishaudioS2 -> /tmp/stable-diffusion-models/audio
 models/florence2 -> /tmp/stable-diffusion-models/llm_checkpoints
+models/frame_interpolation -> /tmp/stable-diffusion-models/video
+models/geometry_estimation -> /tmp/stable-diffusion-models/segmentation
+models/gligen -> /tmp/stable-diffusion-models/misc
 models/grounding-dino -> /tmp/stable-diffusion-models/controlnet
+models/hypernetworks -> /tmp/stable-diffusion-models/misc
 models/inpaint -> /tmp/stable-diffusion-models/vae
 models/insightface -> /tmp/stable-diffusion-models/controlnet
 models/ipadapter -> /tmp/stable-diffusion-models/upscaler
 models/latent_upscale_models -> /tmp/stable-diffusion-models/upscaler
 models/loras -> /tmp/stable-diffusion-models/lora
+models/luts -> /tmp/stable-diffusion-models/misc
 models/mmaudio -> /tmp/stable-diffusion-models/sd
 models/model_patches -> /tmp/stable-diffusion-models/controlnet
 models/onnx -> /tmp/stable-diffusion-models/controlnet
+models/optical_flow -> /tmp/stable-diffusion-models/video
+models/photomaker -> /tmp/stable-diffusion-models/segmentation
 models/pulid -> /tmp/stable-diffusion-models/controlnet
 models/rembg -> /tmp/stable-diffusion-models/controlnet
 models/sam -> /tmp/stable-diffusion-models/controlnet
@@ -39,13 +53,19 @@ models/sam2 -> /tmp/stable-diffusion-models/controlnet
 models/sam3 -> /tmp/stable-diffusion-models/controlnet
 models/sams -> /tmp/stable-diffusion-models/upscaler
 models/smol -> /tmp/stable-diffusion-models/controlnet
+models/style_models -> /tmp/stable-diffusion-models/misc
 models/tangoflux -> /tmp/stable-diffusion-models/llm_checkpoints
 models/tensorrt -> /tmp/stable-diffusion-models/controlnet
 models/text_encoders -> /tmp/stable-diffusion-models/text_encoders
 models/tts -> /tmp/stable-diffusion-models/controlnet
+models/ultralytics -> /tmp/stable-diffusion-models/segmentation
+models/unet -> /tmp/stable-diffusion-models/sd
+models/unirig -> /tmp/stable-diffusion-models/misc
 models/upscale_models -> /tmp/stable-diffusion-models/upscaler
 models/vae -> /tmp/stable-diffusion-models/vae
+models/vae_approx -> /tmp/stable-diffusion-models/misc
 models/vdn -> /tmp/stable-diffusion-models/lora
+models/vfi_models -> /tmp/stable-diffusion-models/video
 models/vitmatte -> /tmp/stable-diffusion-models/controlnet
 models/yolo -> /tmp/stable-diffusion-models/controlnet
 models/yolo-world -> /tmp/stable-diffusion-models/controlnet
