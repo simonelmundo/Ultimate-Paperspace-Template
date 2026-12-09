@@ -212,9 +212,13 @@ def dl_huggingface(model_uri, token=None, dest_dir=None):
     )
 
 def civitai_download_url(model_uri, version_id=None):
-    """Canonical civitai.com download URL: keeps fileId, adds token, works for civitai.red."""
+    """Civitai download URL: keep the caller's host (civitai.red serves readable
+    filenames, civitai.com serves the raw upload name e.g. LoRA.safetensors),
+    keep fileId, add our token."""
     if version_id is None:
         version_id = model_uri.split('/')[-1].split('?')[0]
+    host_match = re.match(r'https?://([^/]+)/', model_uri)
+    host = host_match.group(1) if host_match else 'civitai.com'
     params = []
     if '?' in model_uri:
         for part in model_uri.split('?', 1)[1].split('&'):
@@ -223,7 +227,7 @@ def civitai_download_url(model_uri, version_id=None):
     if civitai_token:
         params.append(f'token={civitai_token}')
     query = f"?{'&'.join(params)}" if params else ''
-    return f"https://civitai.com/api/download/models/{version_id}{query}"
+    return f"https://{host}/api/download/models/{version_id}{query}"
 
 
 def downlaod_model(model_uri, dest_dir=None):
